@@ -1,0 +1,56 @@
+{
+  "app": {
+    "title": "Suivi Budgétaire Quotidien",
+    "subtitle": "Suivez vos dépenses et restez conscient financièrement"
+  },
+  "salary": {
+    "title": "Salaire Mensuel",
+    "save": "Enregistrer"
+  },
+  "stats": {
+    "totalExpenses": "Dépenses Totales",
+    "remainingBalance": "Solde Restant",
+    "dailyBudget": "Budget Quotidien",
+    "daysLeft": "jours restants"
+  },
+  "hints": {
+    "title": "💡 Conseil de Dépense du Jour",
+    "canSpend": "Vous pouvez dépenser jusqu'à",
+    "today": "aujourd'hui",
+    "toStayOnBudget": "pour rester dans le budget pour le reste du mois !",
+    "stretchRemaining": "Étirez vos",
+    "remaining": "restants",
+    "carefully": "prudemment",
+    "forNext": "pour les",
+    "nextDays": "prochains jours.",
+    "exceeded": "⚠️ Vous avez dépassé votre budget de",
+    "cutBack": "Il est temps de réduire les dépenses !"
+  },
+  "expenses": {
+    "addNew": "Ajouter une Nouvelle Dépense",
+    "addTitle": "Ajouter une Dépense",
+    "recent": "Dépenses Récentes",
+    "noExpenses": "Aucune dépense pour le moment. Ajoutez votre première dépense ci-dessus !",
+    "category": "Catégorie",
+    "amount": "Montant",
+    "date": "Date",
+    "description": "Description",
+    "descriptionPlaceholder": "Optionnel",
+    "add": "Ajouter une Dépense",
+    "cancel": "Annuler"
+  },
+  "categories": {
+    "groceries": "Courses",
+    "restaurants": "Restaurants",
+    "housing": "Logement",
+    "transportation": "Transport",
+    "healthcare": "Santé",
+    "internet": "Internet",
+    "phone": "Téléphone",
+    "utilities": "Services Publics",
+    "entertainment": "Divertissement",
+    "sports": "Sport",
+    "coffee": "Café",
+    "shopping": "Shopping"
+  }
+}
